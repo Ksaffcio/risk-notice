@@ -1,0 +1,12 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { readFile } from 'node:fs/promises';
+import { notice, EVIDENCE, HARM } from './notice.mjs';
+const list = JSON.parse(await readFile(new URL('./articles.json', import.meta.url)));
+test('severe harm always says stop, whatever the evidence', () => { for (const evidence of EVIDENCE) assert.equal(notice({ evidence, harm: 'severe', risk: 'X.' }).level, 'stop'); });
+test('harm without a named risk is an error, not a vague banner', () => { for (const harm of ['clinician', 'severe']) assert.throws(() => notice({ evidence: 'none', harm }), /named risk/); });
+test('typos fail', () => { assert.throws(() => notice({ evidence: 'limited', harm: 'low' })); assert.throws(() => notice({ evidence: 'none', harm: 'high' })); });
+test('non-medical articles get no medical notice', () => assert.equal(notice({ technique: false }), null));
+test('established and low risk stays quiet', () => assert.equal(notice({ evidence: 'established', harm: 'low' }), null));
+test('mewing and bonesmashing no longer share a notice', () => { const f = s => notice(list.find(a => a.path.includes(s))); assert.equal(f('does-mewing').level, 'info'); assert.equal(f('is-bonesmashing').level, 'stop'); });
+test('the old wording is gone', () => { for (const a of list) assert.doesNotMatch(JSON.stringify(notice(a)), /limited or inconclusive/); });
+test('every notice is short enough to read', () => { for (const a of list) { const n = notice(a); if (n) assert.ok(`${n.title} ${n.body}`.split(' ').length <= 32, a.path); } });
+test('every combination is handled', () => { for (const evidence of EVIDENCE) for (const harm of HARM) assert.doesNotThrow(() => notice({ evidence, harm, risk: 'X.' })); });

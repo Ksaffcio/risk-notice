@@ -1,0 +1,153 @@
+{
+ "checked": "2026-12-27",
+ "rows": [
+  {
+   "path": "/en/looks/is-bonesmashing-dangerous/",
+   "name": "Is bonesmashing dangerous?",
+   "evidence": "none",
+   "harm": "severe",
+   "risk": "Hitting your face can fracture thin bones and damage nerves, sometimes permanently.",
+   "quote": "there are zero clinical studies, case reports, or medical literature supporting bonesmashing",
+   "disputed": true,
+   "medical": false,
+   "next": {
+    "level": "stop",
+    "title": "Don't try this.",
+    "body": "Hitting your face can fracture thin bones and damage nerves, sometimes permanently. No clinical evidence shows that it works."
+   },
+   "verdict": "too soft"
+  },
+  {
+   "path": "/en/looks/clavicular-hammer-bonesmashing-routine/",
+   "name": "Clavicular's hammer routine",
+   "evidence": "none",
+   "harm": "severe",
+   "risk": "Hitting your face can fracture a cheekbone and change your vision.",
+   "quote": "A fractured zygoma can produce visible deformity, vision changes",
+   "disputed": false,
+   "medical": true,
+   "next": {
+    "level": "stop",
+    "title": "Don't try this.",
+    "body": "Hitting your face can fracture a cheekbone and change your vision. No clinical evidence shows that it works."
+   },
+   "verdict": "missing"
+  },
+  {
+   "path": "/en/glossary/bonesmashing/",
+   "name": "Glossary: bonesmashing",
+   "evidence": "none",
+   "harm": "severe",
+   "risk": "Repeated blows to the face can injure your jaw joint and brain.",
+   "quote": "no scientific evidence supports it",
+   "disputed": false,
+   "medical": false,
+   "next": {
+    "level": "stop",
+    "title": "Don't try this.",
+    "body": "Repeated blows to the face can injure your jaw joint and brain. No clinical evidence shows that it works."
+   },
+   "verdict": "missing"
+  },
+  {
+   "path": "/en/looks/clavicular-aqualyx-jenny-popach/",
+   "name": "The Aqualyx injection",
+   "evidence": "plausible",
+   "harm": "severe",
+   "risk": "Injected by someone without training, it can enter a vessel, gland or nerve.",
+   "quote": "accidental injection into vessels, salivary glands, or nerves",
+   "disputed": false,
+   "medical": true,
+   "next": {
+    "level": "stop",
+    "title": "Don't try this.",
+    "body": "Injected by someone without training, it can enter a vessel, gland or nerve."
+   },
+   "verdict": "missing"
+  },
+  {
+   "path": "/en/looks/clavicular-overdose-pentastack-explained/",
+   "name": "Clavicular's pentastack",
+   "evidence": "disputed",
+   "harm": "severe",
+   "risk": "Stimulants can hide how sedated you are. If someone won't wake up, call emergency services.",
+   "quote": "For an acute overdose, call emergency services",
+   "disputed": false,
+   "medical": true,
+   "next": {
+    "level": "stop",
+    "title": "Don't try this.",
+    "body": "Stimulants can hide how sedated you are. If someone won't wake up, call emergency services."
+   },
+   "verdict": "missing"
+  },
+  {
+   "path": "/en/looks/clavicular-trt-at-14-claim/",
+   "name": "TRT at 14",
+   "evidence": "disputed",
+   "harm": "clinician",
+   "risk": "In teenagers, testosterone can close the growth plates early. The height loss is permanent.",
+   "quote": "Height loss from premature growth plate closure is permanent",
+   "disputed": true,
+   "medical": true,
+   "next": {
+    "level": "doctor",
+    "title": "Only with a doctor.",
+    "body": "In teenagers, testosterone can close the growth plates early. The height loss is permanent."
+   },
+   "verdict": "too soft"
+  },
+  {
+   "path": "/en/looks/does-mewing-work/",
+   "name": "Does mewing work?",
+   "evidence": "disputed",
+   "harm": "low",
+   "risk": "Stop if your jaw hurts.",
+   "quote": "a recipe for TMJ problems",
+   "disputed": true,
+   "medical": true,
+   "next": {
+    "level": "info",
+    "title": "Unproven.",
+    "body": "Weak or conflicting evidence. Risk is low if you do it gently. Stop if your jaw hurts."
+   },
+   "verdict": "keep, reword"
+  },
+  {
+   "path": "/en/looks/clavicular-before-and-after/",
+   "name": "Clavicular before and after",
+   "evidence": "none",
+   "harm": "severe",
+   "risk": "The article mentions bonesmashing, which can fracture facial bones and damage nerves.",
+   "quote": "The hammer routine specifically should not be replicated",
+   "disputed": true,
+   "medical": false,
+   "next": {
+    "level": "stop",
+    "title": "Don't try this.",
+    "body": "The article mentions bonesmashing, which can fracture facial bones and damage nerves. No clinical evidence shows that it works."
+   },
+   "verdict": "too soft"
+  },
+  {
+   "path": "/en/looks/clavicular-psl-system-explained/",
+   "name": "Clavicular's PSL ratings",
+   "technique": false,
+   "quote": "The tier framing is not scientific",
+   "disputed": true,
+   "medical": false,
+   "next": null,
+   "verdict": "remove"
+  },
+  {
+   "path": "/en/dating/passport-bros-explained/",
+   "name": "Passport bros",
+   "technique": false,
+   "quote": "",
+   "disputed": true,
+   "medical": false,
+   "next": null,
+   "verdict": "remove"
+  }
+ ]
+}
